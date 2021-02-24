@@ -1,5 +1,3 @@
-Welcome to the Legend-ALPHA- wiki!
-
 So far, we have the weapon shop. It has bugs where we must make the prices work, but that's for later.
 
 Some ideas for later:
