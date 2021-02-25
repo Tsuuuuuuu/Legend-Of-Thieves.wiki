@@ -12,6 +12,8 @@ Stronger monsters
 
 Quests
 
+Codex
+
 ***
 Mods will allow the player to change the element on their weapons along with allowing them to make them stronger. This will only work on melee weapons.
 
